@@ -4,6 +4,8 @@ A Windows background watcher that runs the official Vencord repair command when 
 
 This is an independent script maintained by [w-rakeeb](https://github.com/w-rakeeb), not an official Vencord project.
 
+**[Download for Windows](https://github.com/w-rakeeb/vencord-auto-repair/releases/latest)** · [Controls](#controls) · [Troubleshooting](#status-and-troubleshooting)
+
 ## Install
 
 1. Download `Vencord-Auto-Repair-Windows.zip` from [Releases](https://github.com/w-rakeeb/vencord-auto-repair/releases/latest).
@@ -14,6 +16,8 @@ This is an independent script maintained by [w-rakeeb](https://github.com/w-rake
 Internet access is required to download Vencord's runtime files. The release ZIP includes the official GUI and CLI installers.
 
 ## Controls
+
+Run **Check Status.cmd** to see whether the watcher is running. **Disable Auto-Repair.cmd** stops the watcher and leaves Vencord installed.
 
 | File | Action |
 | --- | --- |
